@@ -1,5 +1,3 @@
-Welcome to my Node Red Flows Wiki!
-
 # Global Variable:
 
 This sequence sets a variable called global.time_of_day, which informs the lighting flows what brightness level a light should come on to.
